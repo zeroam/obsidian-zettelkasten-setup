@@ -1,0 +1,18 @@
+{
+  "vimMode": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00_Inbox",
+  "attachmentFolderPath": "settings/attachment",
+  "alwaysUpdateLinks": true,
+  "spellcheck": false,
+  "showLineNumber": true,
+  "defaultViewMode": "source",
+  "propertiesInDocument": "source",
+  "foldHeading": true,
+  "showUnsupportedFiles": false,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "livePreview": true,
+  "rightToLeft": false,
+  "useTab": true
+}
