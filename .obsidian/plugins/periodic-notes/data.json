@@ -1,0 +1,34 @@
+{
+  "showGettingStartedBanner": false,
+  "hasMigratedDailyNoteSettings": false,
+  "hasMigratedWeeklyNoteSettings": false,
+  "daily": {
+    "format": "YYYY/MM-MMMM/YYYY-MM-DD-dddd",
+    "template": "settings/template/daily.md",
+    "folder": "03_Tracking/daily",
+    "enabled": true
+  },
+  "weekly": {
+    "format": "gggg-[W]ww",
+    "template": "settings/template/weekly.md",
+    "folder": "03_Tracking/weekly",
+    "enabled": true
+  },
+  "monthly": {
+    "format": "",
+    "template": "settings/template/monthly.md",
+    "folder": "03_Tracking/monthly",
+    "enabled": true
+  },
+  "quarterly": {
+    "format": "",
+    "template": "",
+    "folder": ""
+  },
+  "yearly": {
+    "format": "",
+    "template": "",
+    "folder": "03_Tracking/yearly",
+    "enabled": true
+  }
+}

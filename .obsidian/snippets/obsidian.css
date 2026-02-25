@@ -1,0 +1,10 @@
+.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 코드 블록에 줄 바꿈 비활성화 및 가로 스크롤 추가 */
+pre code {
+    white-space: pre;
+    overflow-x: auto;
+}

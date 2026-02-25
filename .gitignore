@@ -1,0 +1,12 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+
+# OS
+.trash/
+.DS_Store
+
+# Sensitive
+.claude/settings.local.json
+.mcp.json
