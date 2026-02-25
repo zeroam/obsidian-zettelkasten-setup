@@ -97,9 +97,9 @@ Claude Code가 이 파일을 읽고 노트 생성/편집 시 규칙을 따릅니
 4. 글쓰기  → 연결된 노트들에서 패턴 발견 → 글로 발전
 ```
 
-## Vim 키바인딩
+## Vim 모드
 
-`.obsidian.vimrc` 파일에 커스텀 Vim 바인딩이 설정되어 있습니다:
+이 Vault는 기본적으로 Vim 모드가 켜져 있습니다. `.obsidian.vimrc` 파일에 커스텀 바인딩이 설정되어 있습니다:
 
 | 키 | 동작 |
 |----|------|
@@ -108,6 +108,13 @@ Claude Code가 이 파일을 읽고 노트 생성/편집 시 규칙을 따릅니
 | `F9` | 검색 하이라이트 제거 |
 | `Ctrl+O` / `Ctrl+I` | 뒤로/앞으로 이동 |
 | `jj` (Insert mode) | Esc |
+
+### Vim 모드 끄기
+
+Vim에 익숙하지 않다면 아래 두 가지를 설정하세요:
+
+1. **Vim 모드 비활성화**: Settings → Editor → "Vim key bindings" 토글 OFF
+2. **Vimrc 플러그인 비활성화**: Settings → Community plugins → "Obsidian Vimrc Support" 토글 OFF
 
 ## 커스터마이징
 
