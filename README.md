@@ -1,3 +1,5 @@
+
+
 # Obsidian Zettelkasten + PARA Vault
 
 Zettelkasten과 PARA 방법론을 결합한 Obsidian Vault 템플릿입니다.
@@ -35,7 +37,7 @@ settings/
 ### 1. 클론
 
 ```bash
-git clone <repo-url> <vault-name>
+git clone https://github.com/zeroam/obsidian-zettelkasten-setup.git <vault-name>
 ```
 
 ### 2. Obsidian에서 열기
