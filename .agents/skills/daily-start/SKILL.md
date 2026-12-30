@@ -12,7 +12,7 @@ allowed-tools: [Read, Edit, Write, Glob, Grep, Bash]
 
 - 위치와 이름은 `.obsidian/plugins/periodic-notes/data.json`의 `daily`를 따른다. 월과 요일은 있는 일간 노트와 같은 언어로 적는다.
 - 있으면 그대로 쓰고 절대 덮어쓰지 않는다. 없으면 `settings/template/daily.md`로 만든다. `<% %>` 자리에는 실제 날짜를 넣는다.
-- 주 번호는 `weekly`의 형식을 따른다. `gggg-[W]ww`는 옵시디언 언어에 따라 주가 시작하는 요일이 다르므로 있는 주간 노트와 견준다.
+- 주 번호는 `weekly`의 형식인 `gggg-[W]ww`를 따른다. 한국어와 영어 옵시디언에서는 일요일에 주가 시작하고 1월 1일이 든 주가 `W01`이다. 그래서 2026-12-31은 `2027-W01`이다. 달력에 흔한 ISO 주 번호로 계산하지 않는다.
 
 ## 2. 어제를 짚는다
 
