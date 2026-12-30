@@ -10,3 +10,6 @@
 # Sensitive
 .claude/settings.local.json
 .mcp.json
+
+# 최근에 연 노트 제목이 쌓이는 파일
+.obsidian/plugins/recent-files-obsidian/data.json
