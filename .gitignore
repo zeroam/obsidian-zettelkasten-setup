@@ -13,3 +13,13 @@
 
 # 최근에 연 노트 제목이 쌓이는 파일
 .obsidian/plugins/recent-files-obsidian/data.json
+
+# 비밀값과 혼자 볼 노트
+.env
+.env.*
+private/
+
+# 도구가 만드는 파일
+__pycache__/
+.smart-env/
+.claude/worktrees/
