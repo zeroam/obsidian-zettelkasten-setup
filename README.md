@@ -150,3 +150,8 @@ Vim에 익숙하지 않다면 아래 두 가지를 설정하세요:
 - **템플릿**: `settings/template/` 내 파일 수정
 - **AI 규칙**: `AGENTS.md` 수정
 - **AI 스킬**: `.agents/skills/` 내 SKILL.md 수정
+
+## 사용 허락
+
+직접 쓴 규칙, 스킬, 템플릿, 안내는 [MIT](LICENSE) 조건으로 쓸 수 있습니다.
+`.obsidian/plugins`와 `.obsidian/themes`에 함께 든 것은 각자의 조건을 따릅니다. 자세한 내용은 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)를 보세요.
